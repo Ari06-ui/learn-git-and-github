@@ -1,6 +1,7 @@
-hollo, Who are you?
+hollo there, Who are you?
 I am Arijit-Dhara here.
 My age is 21 almost.
 I am a B.tech Student in NSEC
 I am currently learning DSA and Devolopment Skills
 And will do my best to learn it as throughly as possible.
+I as of 18/12/2026 learing git for first time.
