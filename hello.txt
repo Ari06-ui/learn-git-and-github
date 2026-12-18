@@ -1,2 +1,6 @@
-hollo there, Who are you?
+hollo, Who are you?
 I am Arijit-Dhara here.
+My age is 21 almost.
+I am a B.tech Student in NSEC
+I am currently learning DSA and Devolopment Skills
+And will do my best to learn it as throughly as possible.
